@@ -1,21 +1,23 @@
 {
-  "name": "emitrr_backend",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "bcrypt": "^5.1.1",
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0",
-    "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.13.6",
-    "nodemon": "^3.0.3",
-    "pickle": "^0.2.0"
-  }
+"name": "emitrr_backend",
+"version": "1.0.0",
+"description": "Emitrr Backend API",
+"main": "index.js",
+"scripts": {
+"start": "node index.js",
+"dev": "nodemon index.js",
+"test": "echo \"Error: no test specified\" && exit 1"
+},
+"author": "",
+"license": "ISC",
+"dependencies": {
+"bcrypt": "^5.1.1",
+"cors": "^2.8.6",
+"dotenv": "^18.0.10",
+"express": "^5.3.0",
+"jsonwebtoken": "^9.0.3",
+"mongoose": "^9.13.6",
+"nodemon": "^3.0.3",
+"pickle": "^0.2.0"
+}
 }
